@@ -1,0 +1,58 @@
+<section class="certificates-section">
+  <div class="certificates-container">
+
+    <div class="section-heading">
+      <span class="section-tag">MY ACHIEVEMENTS</span>
+      <h2 class="section-title">My <span>Certificates</span></h2>
+      <p>Certifications, workshops and practical training that reflect my learning journey.</p>
+      <div class="certificate-count">
+        <strong>{{ certificates.length < 10 ? '0' + certificates.length : certificates.length }}</strong>
+        Certificates Earned
+      </div>
+    </div>
+
+    <div class="certificates-grid">
+      @for (certificate of certificates; track certificate.id) {
+        <article class="certificate-card">
+
+          <div class="certificate-image">
+            <img [src]="certificate.image" [alt]="certificate.title" loading="lazy">
+          </div>
+
+          <div class="certificate-content">
+            <div class="certificate-meta">
+              <span class="certificate-badge">{{ certificate.category }}</span>
+              <span class="certificate-number">{{ certificate.id < 10 ? '0' + certificate.id : certificate.id }}</span>
+            </div>
+
+            <h3>{{ certificate.title }}</h3>
+            <p class="certificate-organization">{{ certificate.organization }}</p>
+
+            <div class="certificate-details">
+              <div class="detail-row">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>
+                <span>{{ certificate.date }}</span>
+              </div>
+              <div class="detail-row">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5-10-5ZM6 11v5c3 3 9 3 12 0v-5"/></svg>
+                <span>{{ certificate.details }}</span>
+              </div>
+            </div>
+
+            <p class="certificate-description">{{ certificate.description }}</p>
+
+            <a class="view-certificate-btn" [href]="certificate.image" target="_blank" rel="noopener noreferrer">
+              View Certificate <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+      }
+    </div>
+
+    <div class="certificate-note">
+      <h3>Learning Never Stops</h3>
+      <p>I believe in continuous learning and improving my technical knowledge through certifications, workshops and practical experiences.</p>
+    </div>
+
+  </div>
+</section>

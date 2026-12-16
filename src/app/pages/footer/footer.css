@@ -1,0 +1,336 @@
+/* ==========================================
+   PREMIUM BLACK & ORANGE FOOTER
+   ========================================== */
+
+.footer {
+  position: relative;
+  background: #080808;
+  color: #ffffff;
+  padding: 75px 7% 22px;
+  overflow: hidden;
+  border-top: 1px solid rgba(255, 121, 0, 0.25);
+}
+
+/* Top Orange Glow */
+
+.footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 10%;
+  width: 80%;
+  height: 1px;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #ff7900,
+    transparent
+  );
+
+  box-shadow: 0 0 20px rgba(255, 121, 0, 0.5);
+}
+
+/* Main Container */
+
+.footer-container {
+  max-width: 1250px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.3fr;
+  gap: 70px;
+}
+
+/* ==========================================
+   BRAND SECTION
+   ========================================== */
+
+.footer-about h2 {
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin: 0 0 12px;
+}
+
+.footer-about h2 span {
+  color: #ff7900;
+}
+
+.footer-about h4 {
+  color: #ff7900;
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0 0 18px;
+  letter-spacing: 0.5px;
+}
+
+.footer-about p {
+  color: #bdbdbd;
+  line-height: 1.9;
+  max-width: 400px;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* Social Icons */
+
+.footer-socials {
+  display: flex;
+  gap: 13px;
+  margin-top: 20px;
+}
+
+.footer-socials a {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  background: #191919;
+  border: 1px solid #333;
+
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: 700;
+
+  transition: all 0.3s ease;
+}
+
+.footer-socials a:hover {
+  background: #ff7900;
+  color: #080808;
+  border-color: #ff7900;
+
+  transform: translateY(-5px);
+
+  box-shadow: 0 5px 18px rgba(255, 121, 0, 0.3);
+}
+
+/* ==========================================
+   SECTION HEADINGS
+   ========================================== */
+
+.footer h3 {
+  position: relative;
+  color: #ffffff;
+
+  font-size: 19px;
+  font-weight: 700;
+
+  margin: 5px 0 28px;
+  padding-bottom: 12px;
+}
+
+.footer h3::after {
+  content: '';
+  position: absolute;
+
+  left: 0;
+  bottom: 0;
+
+  width: 40px;
+  height: 3px;
+
+  border-radius: 5px;
+
+  background: linear-gradient(
+    90deg,
+    #ffb000,
+    #ff6500
+  );
+}
+
+/* ==========================================
+   QUICK LINKS
+   ========================================== */
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.footer-links a {
+  width: fit-content;
+
+  color: #bdbdbd;
+  text-decoration: none;
+
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #ff7900;
+  transform: translateX(7px);
+}
+
+/* ==========================================
+   CONTACT SECTION
+   ========================================== */
+
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.contact-description {
+  color: #bdbdbd;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: -10px 0 5px;
+}
+
+.footer-contact > a:not(.contact-btn) {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  color: #bdbdbd;
+  font-size: 14px;
+  text-decoration: none;
+
+  transition: 0.3s ease;
+}
+
+.contact-icon {
+  color: #ff7900;
+  font-size: 18px;
+}
+
+.footer-contact > a:not(.contact-btn):hover {
+  color: #ff7900;
+  transform: translateX(5px);
+}
+
+/* Connect Button */
+
+.contact-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+
+  width: fit-content;
+  gap: 25px;
+
+  padding: 12px 22px;
+  margin-top: 8px;
+
+  background: linear-gradient(
+    135deg,
+    #ffb000,
+    #ff6500
+  );
+
+  color: #080808;
+  text-decoration: none;
+
+  font-size: 14px;
+  font-weight: 800;
+
+  border-radius: 30px;
+
+  transition: all 0.3s ease;
+}
+
+.contact-btn:hover {
+  transform: translateY(-4px);
+
+  box-shadow: 0 7px 22px rgba(255, 121, 0, 0.35);
+}
+
+.contact-btn span {
+  font-size: 19px;
+}
+
+/* ==========================================
+   FOOTER BOTTOM
+   ========================================== */
+
+.footer-bottom {
+  max-width: 1250px;
+  margin: 60px auto 0;
+
+  padding-top: 23px;
+
+  border-top: 1px solid #292929;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  flex-wrap: wrap;
+  gap: 15px;
+
+  color: #999999;
+  font-size: 13px;
+}
+
+.footer-bottom p {
+  margin: 0;
+}
+
+.heart {
+  color: #ff7900;
+  font-size: 16px;
+  padding: 0 3px;
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+   ========================================== */
+
+@media (max-width: 900px) {
+
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+  }
+
+  .footer-about {
+    grid-column: 1 / -1;
+  }
+
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+   ========================================== */
+
+@media (max-width: 600px) {
+
+  .footer {
+    padding: 55px 7% 22px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .footer-about {
+    grid-column: auto;
+  }
+
+  .footer-about h2 {
+    font-size: 29px;
+  }
+
+  .footer h3 {
+    margin-bottom: 22px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    margin-top: 40px;
+    gap: 12px;
+  }
+
+}

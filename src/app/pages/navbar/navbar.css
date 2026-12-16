@@ -1,0 +1,176 @@
+/* =========================================
+   PREMIUM BLACK & ORANGE NAVBAR
+   ========================================= */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 18px clamp(16px, 4vw, 64px);
+
+  background: rgba(8, 8, 8, 0.96);
+  border-bottom: 1px solid rgba(255, 121, 0, 0.2);
+
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  backdrop-filter: blur(15px);
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.35);
+}
+
+/* BRAND */
+
+.brand {
+  text-decoration: none;
+  color: #ffffff;
+  transition: 0.3s ease;
+}
+
+.brand-name {
+  display: block;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  transition: 0.3s ease;
+}
+
+.brand-name:hover {
+  color: #ff7900;
+}
+
+.brand-role {
+  display: block;
+  color: #ff7900;
+  font-size: 12px;
+  margin-top: 5px;
+  letter-spacing: 0.5px;
+}
+
+/* NAVIGATION */
+
+.navbar nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: clamp(14px, 2vw, 28px);
+}
+
+.navbar nav a {
+  position: relative;
+  color: #d0d0d0;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 8px 0;
+  transition: all 0.3s ease;
+}
+
+.navbar nav a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #ffb000, #ff6500);
+  transition: width 0.3s ease;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+  color: #ff7900;
+}
+
+.navbar nav a:hover::after,
+.navbar nav a.active::after {
+  width: 100%;
+}
+
+/* RESUME BUTTON */
+
+.resume {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 12px 24px;
+  border-radius: 30px;
+
+  background: linear-gradient(135deg, #ffb000, #ff6500);
+  color: #080808;
+
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 800;
+
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+
+  box-shadow: 0 4px 15px rgba(255, 121, 0, 0.2);
+}
+
+.resume:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 22px rgba(255, 121, 0, 0.4);
+  background: linear-gradient(135deg, #ff6500, #ffb000);
+}
+
+/* TABLET */
+
+@media (max-width: 992px) {
+  .navbar {
+    justify-content: center;
+    gap: 18px;
+  }
+
+  .navbar nav {
+    justify-content: center;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    justify-content: center;
+    padding: 18px 15px;
+    gap: 18px;
+  }
+
+  .brand {
+    text-align: center;
+  }
+
+  .brand-name {
+    font-size: 21px;
+  }
+
+  .navbar nav {
+    justify-content: center;
+    gap: 12px 20px;
+  }
+
+  .navbar nav a {
+    font-size: 13px;
+  }
+
+  .resume {
+    padding: 11px 22px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 400px) {
+  .navbar nav {
+    gap: 10px 15px;
+  }
+
+  .navbar nav a {
+    font-size: 12px;
+  }
+}
