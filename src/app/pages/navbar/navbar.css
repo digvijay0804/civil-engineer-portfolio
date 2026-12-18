@@ -173,4 +173,14 @@
   .navbar nav a {
     font-size: 12px;
   }
+}@media (max-width: 480px) {
+  .nav-links {
+    gap: 10px;
+    font-size: 11px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+  }
+  .nav-links a {
+    white-space: nowrap;
+  }
 }
